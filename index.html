@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>İlim Şehri — Mobil Uygulama</title>
+  <meta name="description" content="İlim Şehri: dua, Kur’an, zikir, namaz vakitleri ve Ehlibeyt içerikleri sunan mobil uygulama." />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #f7f3ea;
+      --ink: #1c1914;
+      --muted: #5c5348;
+      --accent: #0f5c4c;
+      --card: #fffdf8;
+      --line: #e4d8c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #efe6d4 0%, var(--bg) 40%, #f4efe6 100%);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand img {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      object-fit: cover;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+    }
+    .tagline {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 22px 18px;
+      margin: 18px 0;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--ink); font-size: 1.02rem; }
+    ul { padding-left: 1.2rem; margin: 8px 0 0; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .links { display: flex; flex-wrap: wrap; gap: 12px 18px; margin-top: 10px; }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <img src="logo.png" alt="İlim Şehri logosu" width="72" height="72" />
+      <div>
+        <h1>İlim Şehri</h1>
+        <p class="tagline">Mobil uygulama ana sayfası</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>Uygulamanın amacı</h2>
+      <p>
+        <strong>İlim Şehri</strong>, kullanıcıların İslami içeriklere kolayca erişmesi için
+        geliştirilmiş bir mobil uygulamadır. Uygulama; dualar ve münacatlar, Kur’an-ı Kerim
+        ve meal/tefsir, zikir, namaz vakitleri, kıble, sesli kitaplar ve benzeri dini-eğitim
+        içerikleri sunar.
+      </p>
+      <p>
+        Google hesabı ile giriş isteğe bağlıdır; giriş; hesap eşleme, favoriler/profil,
+        soru-cevap ve bildirim gibi özellikler için kullanılır.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Ne sunar?</h2>
+      <ul>
+        <li>Dua, münacat ve zikir metinleri</li>
+        <li>Kur’an, meal ve tefsir okuma</li>
+        <li>Namaz vakitleri ve kıble</li>
+        <li>Sesli içerikler ve kütüphane</li>
+        <li>Hesap ile kişiselleştirme (isteğe bağlı)</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Google API kullanımı</h2>
+      <p>
+        İlim Şehri, Google Sign-In / Google API’lerini yalnızca kimlik doğrulama ve
+        uygulamanın temel işlevleri için kullanır. Uygulama Google API’lerini
+        <strong>AI ile üretilmiş rızasız mahrem görüntü (AI NCII)</strong> oluşturmak,
+        dağıtmak veya buna yardımcı olmak için kullanmaz.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Bağlantılar</h2>
+      <div class="links">
+        <a href="privacy.html">Gizlilik Politikası</a>
+        <a href="mailto:info@hekimane.com">İletişim</a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> İlim Şehri · Geliştirici / yayıncı: Hekimane
+    </footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

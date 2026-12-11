@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gizlilik Politikası — İlim Şehri</title>
+  <meta name="description" content="İlim Şehri mobil uygulaması gizlilik politikası: toplanan veriler, kullanım amaçları ve haklarınız." />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #f7f3ea;
+      --ink: #1c1914;
+      --muted: #5c5348;
+      --accent: #0f5c4c;
+      --card: #fffdf8;
+      --line: #e4d8c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #efe6d4 0%, var(--bg) 40%, #f4efe6 100%);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+    a { color: var(--accent); }
+    h1 { color: var(--accent); font-size: clamp(1.8rem, 4vw, 2.3rem); margin: 0 0 8px; }
+    h2 { color: var(--accent); font-size: 1.2rem; margin: 28px 0 8px; }
+    .meta { color: var(--muted); margin-bottom: 24px; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 8px 22px 22px;
+    }
+    ul { padding-left: 1.2rem; }
+    li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← İlim Şehri ana sayfa</a></p>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">Uygulama: <strong>İlim Şehri</strong> · Son güncelleme: 11 Aralık 2026</p>
+
+    <div class="panel">
+      <h2>1. Kapsam</h2>
+      <p>
+        Bu politika, İlim Şehri mobil uygulamasını (“Uygulama”) kullandığınızda
+        hangi verilerin toplandığını, neden işlendiğini ve haklarınızı açıklar.
+        Uygulama Hekimane tarafından sunulur.
+      </p>
+
+      <h2>2. Topladığımız veriler</h2>
+      <p>Özelliğe göre aşağıdaki veriler işlenebilir:</p>
+      <ul>
+        <li>
+          <strong>Hesap / Google Sign-In:</strong> Google hesabınızdan alınan
+          ad, e-posta adresi ve profil fotoğrafı URL’si; Firebase Authentication
+          kullanıcı kimliği (UID).
+        </li>
+        <li>
+          <strong>Profil ve uygulama verileri:</strong> favoriler, okuma/ilerleme
+          tercihleri, yönlendirme (referral) kodları ve hesapla ilişkili benzer
+          kayıtlar (Firestore).
+        </li>
+        <li>
+          <strong>Bildirimler:</strong> push bildirimleri için cihaz FCM token’ı.
+        </li>
+        <li>
+          <strong>Konum (isteğe bağlı):</strong> kıble ve konum temelli namaz
+          vakitleri için cihaz konum izni; konum verisi kıble/vakit hesaplama
+          amacıyla kullanılır.
+        </li>
+        <li>
+          <strong>Kullanıcı içerikleri:</strong> soru sorma / destek gibi
+          özelliklerde gönderdiğiniz metinler.
+        </li>
+        <li>
+          <strong>Cihaz içi ayarlar:</strong> ses, görünüm, bildirim tercihleri
+          gibi veriler çoğunlukla cihazınızda saklanır.
+        </li>
+        <li>
+          <strong>Satın alma:</strong> uygulama içi destek/abonelik işlemlerinde
+          mağaza (Apple/Google) satın alma bilgileri; ödeme kartı bilgileri
+          uygulamamızda tutulmaz.
+        </li>
+      </ul>
+
+      <h2>3. Verileri neden kullanıyoruz?</h2>
+      <ul>
+        <li>Giriş yapmak ve hesabınızı tanımak</li>
+        <li>Favoriler, ilerleme ve kişiselleştirilmiş içerik sunmak</li>
+        <li>Bildirim göndermek (izin verdiğinizde)</li>
+        <li>Kıble ve namaz vakti özelliklerini çalıştırmak</li>
+        <li>Destek taleplerini yanıtlamak ve uygulamayı iyileştirmek</li>
+        <li>Güvenlik, kötüye kullanım önleme ve yasal yükümlülükler</li>
+      </ul>
+
+      <h2>4. Üçüncü taraf hizmetler</h2>
+      <p>Uygulama şu hizmetleri kullanabilir:</p>
+      <ul>
+        <li><strong>Google Sign-In / Google API’ler</strong> — kimlik doğrulama</li>
+        <li><strong>Firebase Authentication, Cloud Firestore, Cloud Messaging</strong> — hesap, veri saklama, bildirim</li>
+        <li><strong>Apple App Store / Google Play</strong> — dağıtım ve uygulama içi satın alma</li>
+      </ul>
+      <p>
+        Bu hizmetlerin kendi gizlilik politikaları da geçerlidir. Google API’lerini
+        AI ile üretilmiş rızasız mahrem görüntü (AI NCII) için kullanmayız.
+      </p>
+
+      <h2>5. Paylaşım</h2>
+      <p>
+        Kişisel verilerinizi satmayız. Veriler yalnızca hizmeti sağlamak için
+        yukarıdaki altyapı sağlayıcılarıyla, yasal zorunluluk halinde veya açık
+        rızanızla paylaşılabilir.
+      </p>
+
+      <h2>6. Saklama</h2>
+      <p>
+        Veriler, hesabınız aktif olduğu ve hizmeti sunmak için gerekli olduğu
+        süre boyunca saklanır. Hesap silme talebinde, yasal saklama
+        yükümlülükleri saklı kalmak kaydıyla silme/anonimleştirme süreçleri
+        işletilir.
+      </p>
+
+      <h2>7. Güvenlik</h2>
+      <p>
+        Verilerin korunması için makul teknik ve idari önlemler alınır. Hiçbir
+        yöntem %100 güvenli değildir; riskleri en aza indirmeye çalışırız.
+      </p>
+
+      <h2>8. Çocuklar</h2>
+      <p>
+        Uygulama genel kitleye yöneliktir. Bilerek 13 yaş altından kişisel veri
+        toplamayı amaçlamayız. Böyle bir veri fark edilirse silinmesi için
+        bizimle iletişime geçin.
+      </p>
+
+      <h2>9. Haklarınız</h2>
+      <p>
+        Yürürlükteki mevzuat kapsamında verilerinize erişim, düzeltme, silme ve
+        işlemenin kısıtlanması taleplerinde bulunabilirsiniz. Google hesabı ile
+        verdiğiniz izinleri Google hesap ayarlarından da yönetebilirsiniz.
+      </p>
+
+      <h2>10. İletişim</h2>
+      <p>
+        Gizlilik talepleri için:
+        <a href="mailto:info@hekimane.com">info@hekimane.com</a>
+      </p>
+
+      <h2>11. Değişiklikler</h2>
+      <p>
+        Bu politikayı güncelleyebiliriz. Güncel sürüm bu sayfada yayınlanır;
+        önemli değişikliklerde uygulama veya bu sayfa üzerinden bilgilendirme
+        yapılabilir.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
